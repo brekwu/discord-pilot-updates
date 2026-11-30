@@ -1,8 +1,8 @@
-version: 1.27.91
+version: 1.27.92
 files:
-  - url: https://github.com/brekwu/discord-pilot-updates/releases/download/admin-control-v1.27.91/AdminControl-Setup-1.27.91.exe
-    sha512: WT4KIXVti+Te05ur9ST1CE5M2+JkamV+ZWMQuFrjfk9P1TlMBucYrdy7U59DESNd6X6JFfW16bt0ATygGABeqw==
-    size: 100235906
-path: https://github.com/brekwu/discord-pilot-updates/releases/download/admin-control-v1.27.91/AdminControl-Setup-1.27.91.exe
-sha512: WT4KIXVti+Te05ur9ST1CE5M2+JkamV+ZWMQuFrjfk9P1TlMBucYrdy7U59DESNd6X6JFfW16bt0ATygGABeqw==
-releaseDate: '2026-11-30T07:47:30.667Z'
+  - url: https://github.com/brekwu/discord-pilot-updates/releases/download/admin-control-v1.27.92/AdminControl-Setup-1.27.92.exe
+    sha512: Lw3USjtPg4lGPsR5Y64rDMJcK/EJ2vRChYau/7e3+oQRfL9tnve5dPgPd0KCLHv/YC/jHGuQfZuQ4wkRtQYhDw==
+    size: 100238955
+path: https://github.com/brekwu/discord-pilot-updates/releases/download/admin-control-v1.27.92/AdminControl-Setup-1.27.92.exe
+sha512: Lw3USjtPg4lGPsR5Y64rDMJcK/EJ2vRChYau/7e3+oQRfL9tnve5dPgPd0KCLHv/YC/jHGuQfZuQ4wkRtQYhDw==
+releaseDate: '2026-11-30T07:51:27.018Z'
